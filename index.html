@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amay Chinchmalatpure | Neural Data OS</title>
+    <meta name="description"
+        content="Portfolio of Amay Chinchmalatpure - Data Analyst and AI/ML Engineer with experience at IBM and Google.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========================================
+         NEURAL BOOT SYSTEM
+    ======================================== -->
+    <div class="boot-screen" id="bootScreen">
+        <div class="boot-scanlines"></div>
+        <div class="boot-grid-bg"></div>
+        <div class="boot-container">
+            <div class="neural-logo">
+                <div class="neural-core">
+                    <div class="core-ring ring-1"></div>
+                    <div class="core-ring ring-2"></div>
+                    <div class="core-ring ring-3"></div>
+                    <div class="core-center">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path
+                                d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83">
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="boot-title">NEURAL DATA OS</div>
+            <div class="boot-version">v3.0.1 // DATA ANALYST SYSTEM</div>
+            <div class="boot-terminal" id="bootTerminal">
+                <div class="boot-line" id="bootLine"></div>
+            </div>
+            <div class="boot-progress-container">
+                <div class="boot-progress">
+                    <div class="boot-progress-bar" id="bootProgressBar"></div>
+                    <div class="boot-progress-glow"></div>
+                </div>
+                <div class="boot-progress-text" id="bootProgressText">0%</div>
+            </div>
+            <div class="boot-skip">[ PRESS ANY KEY TO SKIP ]</div>
+        </div>
+        <div class="boot-particles" id="bootParticles"></div>
+    </div>
+
+    <!-- ========================================
+         DATA QUERY TERMINAL
+    ======================================== -->
+    <div class="terminal-screen" id="terminalScreen">
+        <div class="terminal-bg-grid"></div>
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="terminal-btn red"></span>
+                    <span class="terminal-btn yellow"></span>
+                    <span class="terminal-btn green"></span>
+                </div>
+                <div class="terminal-title">
+                    <span class="terminal-icon">⬡</span>
+                    NEURAL_QUERY_ENGINE :: amy@datacore
+                </div>
+                <div class="terminal-status">
+                    <span class="status-indicator"></span>
+                    CONNECTED
+                </div>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+                <div class="terminal-output" id="terminalOutput">
+                    <pre class="terminal-ascii">
+╔═══════════════════════════════════════════════════════════════╗
+║  ███╗   ██╗███████╗██╗   ██╗██████╗  █████╗ ██╗               ║
+║  ████╗  ██║██╔════╝██║   ██║██╔══██╗██╔══██╗██║               ║
+║  ██╔██╗ ██║█████╗  ██║   ██║██████╔╝███████║██║               ║
+║  ██║╚██╗██║██╔══╝  ██║   ██║██╔══██╗██╔══██║██║               ║
+║  ██║ ╚████║███████╗╚██████╔╝██║  ██║██║  ██║███████╗          ║
+║  ╚═╝  ╚═══╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝          ║
+║                                       D A T A   O S           ║
+╚═══════════════════════════════════════════════════════════════╝
+                    </pre>
+                    <div class="terminal-line">
+                        <span class="terminal-success">[SYSTEM]</span> Neural Data OS initialized successfully.
+                    </div>
+                    <div class="terminal-line">
+                        <span class="terminal-info">[INFO]</span> Welcome to Amy's Data Query Engine.
+                    </div>
+                    <div class="terminal-line">
+                        <span class="terminal-muted">[HINT]</span> Type <span class="terminal-highlight">HELP</span> for
+                        available commands or <span class="terminal-highlight">ACCESS NEURAL.SYSTEM</span> to enter.
+                    </div>
+                    <div class="terminal-line">&nbsp;</div>
+                </div>
+                <div class="terminal-input-line">
+                    <span class="terminal-prompt">
+                        <span class="prompt-user">visitor</span>
+                        <span class="prompt-at">@</span>
+                        <span class="prompt-host">neural</span>
+                        <span class="prompt-separator">:</span>
+                        <span class="prompt-path">~/data</span>
+                        <span class="prompt-symbol">$</span>
+                    </span>
+                    <input type="text" class="terminal-input" id="terminalInput" autofocus autocomplete="off"
+                        spellcheck="false" placeholder="Enter query...">
+                </div>
+            </div>
+        </div>
+        <button class="terminal-minimize-btn" id="terminalMinimize" title="Minimize Terminal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="4,14 10,14 10,20"></polyline>
+                <polyline points="20,10 14,10 14,4"></polyline>
+                <line x1="14" y1="10" x2="21" y2="3"></line>
+                <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+        </button>
+    </div>
+
+    <!-- ========================================
+         NEURAL OS DASHBOARD (Main Portfolio)
+    ======================================== -->
+    <div class="os-dashboard" id="osDashboard">
+        <!-- System Background -->
+        <div class="system-bg">
+            <div class="grid-overlay"></div>
+            <div class="noise-overlay"></div>
+        </div>
+
+        <!-- System Status Bar -->
+        <div class="system-bar" id="systemBar">
+            <div class="system-bar-left">
+                <span class="system-logo">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83"></path>
+                    </svg>
+                    NEURAL OS
+                </span>
+                <span class="system-divider">|</span>
+                <span class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ACTIVE
+                </span>
+            </div>
+            <div class="system-bar-center">
+                <span id="systemTime"></span>
+            </div>
+            <div class="system-bar-right">
+                <button class="system-btn" id="openTerminalBtn" title="Open Terminal">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="4,17 10,11 4,5"></polyline>
+                        <line x1="12" y1="19" x2="20" y2="19"></line>
+                    </svg>
+                </button>
+                <span class="system-metric">
+                    <span class="metric-label">CPU</span>
+                    <span class="metric-value" id="cpuMetric">24%</span>
+                </span>
+                <span class="system-metric">
+                    <span class="metric-label">MEM</span>
+                    <span class="metric-value" id="memMetric">1.2GB</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="nav" id="nav">
+            <div class="nav-container">
+                <a href="#" class="nav-logo">
+                    <div class="logo-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                    </div>
+                    <span>Amy<span class="text-gradient">.neural</span></span>
+                </a>
+                <div class="nav-links">
+                    <a href="#about" class="nav-link" data-section="about">
+                        <span class="nav-link-icon">01</span>
+                        About
+                    </a>
+                    <a href="#skills" class="nav-link" data-section="skills">
+                        <span class="nav-link-icon">02</span>
+                        Skills
+                    </a>
+                    <a href="#projects" class="nav-link" data-section="projects">
+                        <span class="nav-link-icon">03</span>
+                        Projects
+                    </a>
+                    <a href="#experience" class="nav-link" data-section="experience">
+                        <span class="nav-link-icon">04</span>
+                        Experience
+                    </a>
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <span class="nav-link-icon">05</span>
+                        Contact
+                    </a>
+                    <a href="Amy_P_Resume (1).pdf" class="btn-accent-sm" download="Amay_Chinchmalatpure_Resume.pdf"
+                        target="_blank">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7,10 12,15 17,10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Resume
+                    </a>
+                    <a href="#contact" class="btn-glow-sm">Initialize Contact</a>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="nav-mobile" id="navMobile">
+                <a href="#about" class="nav-mobile-link">About</a>
+                <a href="#skills" class="nav-mobile-link">Skills</a>
+                <a href="#projects" class="nav-mobile-link">Projects</a>
+                <a href="#experience" class="nav-mobile-link">Experience</a>
+                <a href="#contact" class="nav-mobile-link">Contact</a>
+                <a href="Amy_P_Resume (1).pdf" class="btn-accent" download="Amay_Chinchmalatpure_Resume.pdf"
+                    target="_blank">Download Resume</a>
+                <a href="#contact" class="btn-glow">Initialize Contact</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section - LIVE DATA CORE -->
+        <section class="hero" id="hero">
+            <canvas id="particleCanvas"></canvas>
+            <div class="hero-bg-shapes">
+                <div class="bg-shape shape-1"></div>
+                <div class="bg-shape shape-2"></div>
+                <div class="bg-shape shape-3"></div>
+            </div>
+
+            <!-- Data Stream Lines -->
+            <div class="data-streams">
+                <div class="data-stream stream-1"></div>
+                <div class="data-stream stream-2"></div>
+                <div class="data-stream stream-3"></div>
+            </div>
+
+            <div class="container hero-content">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <div class="hero-badge reveal">
+                            <span class="badge-dot"></span>
+                            <span class="badge-text">
+                                <span class="badge-status">SYSTEM STATUS:</span>
+                                Available for Opportunities
+                            </span>
+                        </div>
+                        <h1 class="hero-title reveal">
+                            <span class="title-prefix">&gt; INITIALIZING_</span>
+                            Hi, I'm <span class="hacker-name" id="hackerName" data-value="Amay">Amay</span>
+                            <span class="hero-subtitle">
+                                <span class="subtitle-bracket">[</span>
+                                <span id="typingText"></span>
+                                <span class="cursor"></span>
+                                <span class="subtitle-bracket">]</span>
+                            </span>
+                        </h1>
+                        <p class="hero-description reveal">
+                            <span class="code-comment">// Transforming data into actionable insights</span><br>
+                            B.Tech student specializing in
+                            <span class="text-gradient">AI & Data Science</span> with hands-on experience
+                            at <span class="text-gradient-accent">IBM(Edu-net, AICTE)</span> and <span
+                                class="text-gradient-purple">Google</span>.
+                        </p>
+
+                        <!-- Live KPI Cards -->
+                        <div class="hero-kpis reveal">
+                            <div class="kpi-card">
+                                <div class="kpi-data">
+                                    <span class="kpi-value" data-count="35">0</span>
+                                    <span class="kpi-label">Certifications</span>
+                                </div>
+                                <div class="kpi-indicator up"></div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-data">
+                                    <span class="kpi-value" data-count="4">0</span>
+                                    <span class="kpi-label">Projects</span>
+                                </div>
+                                <div class="kpi-indicator up"></div>
+                            </div>
+                            <div class="kpi-card">
+                                <div class="kpi-data">
+                                    <span class="kpi-value" data-count="2">0</span>
+                                    <span class="kpi-label">Internships</span>
+                                </div>
+                                <div class="kpi-indicator stable"></div>
+                            </div>
+                        </div>
+
+                        <div class="hero-buttons reveal">
+                            <a href="#projects" class="btn-glow">
+                                <span class="btn-icon">▶</span>
+                                Run Analysis
+                            </a>
+                            <a href="#contact" class="btn-ghost">
+                                <span class="btn-icon">◈</span>
+                                Establish Connection
+                            </a>
+                        </div>
+                        <div class="hero-socials reveal">
+                            <a href="https://linkedin.com/in/amy716" target="_blank" class="social-link"
+                                data-tooltip="LinkedIn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                            <a href="mailto:amaychinchmalatpure77@gmail.com" class="social-link social-accent"
+                                data-tooltip="Email">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </a>
+                            <a href="tel:+917020859930" class="social-link social-highlight" data-tooltip="Phone">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/Amy-7-ch" target="_blank" class="social-link"
+                                data-tooltip="GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="profile-container">
+                            <div class="profile-ring ring-1"></div>
+                            <div class="profile-ring ring-2"></div>
+                            <div class="profile-scanner"></div>
+                            <div class="profile-glow"></div>
+                            <div class="profile-wrapper">
+                                <img src="ei_1757682735199-removebg-preview (1).png" alt="Profile"
+                                    class="profile-image">
+                            </div>
+                            <div class="profile-data-overlay">
+                                <span class="data-label">ID: AMY_001</span>
+                                <span class="data-label">STATUS: ACTIVE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator">
+                <span class="scroll-text">SCROLL TO EXPLORE</span>
+                <div class="scroll-line">
+                    <div class="scroll-dot"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="section-marker">
+                <span class="marker-number">01</span>
+                <span class="marker-line"></span>
+            </div>
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-visual reveal">
+                        <div class="data-visualization">
+                            <svg class="about-chart" viewBox="0 0 400 300">
+                                <defs>
+                                    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="var(--primary)" stop-opacity="0.2" />
+                                        <stop offset="50%" stop-color="var(--primary)" />
+                                        <stop offset="100%" stop-color="var(--primary)" stop-opacity="0.2" />
+                                    </linearGradient>
+                                    <filter id="glow">
+                                        <feGaussianBlur stdDeviation="3" result="blur" />
+                                        <feMerge>
+                                            <feMergeNode in="blur" />
+                                            <feMergeNode in="SourceGraphic" />
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <!-- Grid Lines -->
+                                <g class="chart-grid">
+                                    <line x1="20" y1="50" x2="380" y2="50" stroke="var(--border)" stroke-width="1"
+                                        opacity="0.3" />
+                                    <line x1="20" y1="100" x2="380" y2="100" stroke="var(--border)" stroke-width="1"
+                                        opacity="0.3" />
+                                    <line x1="20" y1="150" x2="380" y2="150" stroke="var(--border)" stroke-width="1"
+                                        opacity="0.3" />
+                                    <line x1="20" y1="200" x2="380" y2="200" stroke="var(--border)" stroke-width="1"
+                                        opacity="0.3" />
+                                    <line x1="20" y1="250" x2="380" y2="250" stroke="var(--border)" stroke-width="1"
+                                        opacity="0.3" />
+                                </g>
+                                <!-- Data Line -->
+                                <path class="chart-line" d="M 30 200 Q 80 180 120 150 T 200 120 T 280 80 T 370 60"
+                                    stroke="url(#lineGrad)" stroke-width="3" fill="none" filter="url(#glow)" />
+                                <!-- Data Points -->
+                                <circle class="chart-dot" cx="30" cy="200" r="6" fill="var(--primary)" />
+                                <circle class="chart-dot" cx="120" cy="150" r="6" fill="var(--primary)" />
+                                <circle class="chart-dot" cx="200" cy="120" r="6" fill="var(--accent)" />
+                                <circle class="chart-dot" cx="280" cy="80" r="6" fill="var(--purple)" />
+                                <circle class="chart-dot" cx="370" cy="60" r="6" fill="var(--primary)" />
+                                <!-- Labels -->
+                                <text x="30" y="280" fill="var(--muted-foreground)" font-size="11"
+                                    font-family="var(--font-mono)">2024</text>
+                                <text x="120" y="280" fill="var(--muted-foreground)" font-size="11"
+                                    font-family="var(--font-mono)">2025</text>
+                                <text x="200" y="280" fill="var(--muted-foreground)" font-size="11"
+                                    font-family="var(--font-mono)">GROWTH</text>
+                                <text x="280" y="280" fill="var(--muted-foreground)" font-size="11"
+                                    font-family="var(--font-mono)">SKILLS</text>
+                                <text x="350" y="280" fill="var(--muted-foreground)" font-size="11"
+                                    font-family="var(--font-mono)">FUTURE</text>
+                            </svg>
+                        </div>
+                        <div class="about-stat-card">
+                            <span class="stat-icon">📈</span>
+                            <div>
+                                <div class="stat-label">GROWTH TRAJECTORY</div>
+                                <div class="stat-value text-gradient">+180%</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <div class="section-tag reveal">// PROFILE_DATA</div>
+                        <h2 class="section-title reveal">Transforming Data Into <span class="text-gradient">Actionable
+                                Insights</span></h2>
+                        <p class="section-description reveal">
+                            I'm a passionate Data Analyst enthusiast currently pursuing B.Tech in
+                            Artificial Intelligence and Data Science. With experience at IBM and Google,
+                            I specialize in building intelligent systems that drive decision-making.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight-card reveal" data-index="01">
+                                <div class="highlight-index">01</div>
+                                <div class="highlight-icon">🎓</div>
+                                <h3>B.Tech AI & DS</h3>
+                                <p>P.R. Pote Patil College, 2024-2028</p>
+                            </div>
+                            <div class="highlight-card reveal" data-index="02">
+                                <div class="highlight-index">02</div>
+                                <div class="highlight-icon">💼</div>
+                                <h3>IBM AI/ML Intern</h3>
+                                <p>Building cutting-edge AI solutions</p>
+                            </div>
+                            <div class="highlight-card reveal" data-index="03">
+                                <div class="highlight-index">03</div>
+                                <div class="highlight-icon">👥</div>
+                                <h3>GDG President</h3>
+                                <p>Leading Google Developer Group</p>
+                            </div>
+                            <div class="highlight-card reveal" data-index="04">
+                                <div class="highlight-index">04</div>
+                                <div class="highlight-icon">✨</div>
+                                <h3>Google Ambassador</h3>
+                                <p>Fostering tech community</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section - CAPABILITY MATRIX -->
+        <section class="section section-alt" id="skills">
+            <div class="section-marker">
+                <span class="marker-number">02</span>
+                <span class="marker-line"></span>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag reveal">// CAPABILITY_MATRIX</div>
+                    <h2 class="section-title reveal">Skills & <span class="text-gradient">Technologies</span></h2>
+                    <p class="section-description reveal">A comprehensive toolkit for data analysis, machine learning,
+                        and building intelligent systems</p>
+                </div>
+                <div class="skills-matrix">
+                    <div class="skill-card reveal" data-color="primary">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="16,18 22,12 16,6"></polyline>
+                                    <polyline points="8,6 2,12 8,18"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Programming</h3>
+                                <span class="skill-category">CORE_LANGUAGES</span>
+                            </div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Python</span><span class="skill-percent">90%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>SQL</span><span class="skill-percent">85%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>JavaScript</span><span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>R</span><span class="skill-percent">70%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal" data-color="purple">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-header">
+                            <div class="skill-icon purple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+                                    <path d="M20.84 4.61a10 10 0 0 0-8.45-2.53"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>AI/ML</h3>
+                                <span class="skill-category">INTELLIGENCE_LAYER</span>
+                            </div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Machine Learning</span><span
+                                        class="skill-percent purple">88%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>TensorFlow</span><span
+                                        class="skill-percent purple">80%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>scikit-learn</span><span
+                                        class="skill-percent purple">85%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>NLP</span><span class="skill-percent purple">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal" data-color="accent">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-header">
+                            <div class="skill-icon accent">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Data Analytics</h3>
+                                <span class="skill-category">ANALYSIS_ENGINE</span>
+                            </div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Data Visualization</span><span
+                                        class="skill-percent accent">92%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Pandas</span><span class="skill-percent accent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>NumPy</span><span class="skill-percent accent">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Plotly</span><span class="skill-percent accent">82%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 82%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal" data-color="primary">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Databases</h3>
+                                <span class="skill-category">DATA_STORAGE</span>
+                            </div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>SQL</span><span class="skill-percent">85%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Query Optimization</span><span
+                                        class="skill-percent">78%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 78%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Database Design</span><span
+                                        class="skill-percent">75%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Data Preprocessing</span><span
+                                        class="skill-percent">88%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill primary" style="--width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal" data-color="accent">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-header">
+                            <div class="skill-icon accent">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Cloud & Tools</h3>
+                                <span class="skill-category">INFRASTRUCTURE</span>
+                            </div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Google Cloud</span><span
+                                        class="skill-percent accent">80%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>IBM Watson</span><span
+                                        class="skill-percent accent">75%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Git/GitHub</span><span
+                                        class="skill-percent accent">85%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Data Reporting</span><span
+                                        class="skill-percent accent">90%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill accent" style="--width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal" data-color="purple">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-header">
+                            <div class="skill-icon purple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z">
+                                    </path>
+                                    <polyline points="14,2 14,8 20,8"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Frameworks</h3>
+                                <span class="skill-category">DEV_TOOLS</span>
+                            </div>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>TensorFlow</span><span
+                                        class="skill-percent purple">80%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Computer Vision</span><span
+                                        class="skill-percent purple">72%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 72%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Web Development</span><span
+                                        class="skill-percent purple">75%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>API Integration</span><span
+                                        class="skill-percent purple">70%</span></div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill purple" style="--width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Dashboard -->
+                <div class="stats-dashboard">
+                    <div class="stats-header reveal">
+                        <span class="stats-title">SYSTEM_METRICS</span>
+                        <span class="stats-update">Last updated: <span id="statsTime">now</span></span>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card reveal">
+                            <div class="stat-icon-bg"></div>
+                            <span class="stat-number text-gradient" data-count="5">0</span>
+                            <span class="stat-text">Certifications</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="--width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal">
+                            <div class="stat-icon-bg"></div>
+                            <span class="stat-number text-gradient-accent" data-count="4">0</span>
+                            <span class="stat-text">Major Projects</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill accent" style="--width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal">
+                            <div class="stat-icon-bg"></div>
+                            <span class="stat-number text-gradient-purple" data-count="3">0</span>
+                            <span class="stat-text">Internships</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill purple" style="--width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal">
+                            <div class="stat-icon-bg"></div>
+                            <span class="stat-number text-gradient" data-count="1000">0</span>
+                            <span class="stat-text">Community Members</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="--width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section - CASE STUDY ENGINE -->
+        <section class="section" id="projects">
+            <div class="section-marker">
+                <span class="marker-number">03</span>
+                <span class="marker-line"></span>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag reveal">// CASE_STUDY_ENGINE</div>
+                    <h2 class="section-title reveal">Data-Driven <span class="text-gradient">Projects</span></h2>
+                    <p class="section-description reveal">Showcasing innovative solutions that leverage AI, ML, and data
+                        analytics</p>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1: PramaanX -->
+                    <article class="project-card reveal" data-project="pramaanx">
+                        <div class="project-status">
+                            <span class="status-badge">ANALYSIS COMPLETE</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon">🧠</div>
+                            <button class="project-expand-btn" aria-label="Expand project details">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="project-id">PROJECT_001</div>
+                        <h3 class="project-title">PramaanX</h3>
+                        <p class="project-subtitle">Intelligent Voter Authentication & Verification System</p>
+
+                        <!-- Compact View -->
+                        <div class="project-compact">
+                            <p class="project-description">Voter authentication platform with biometric verification and
+                                fraud prevention using advanced computer vision algorithms.</p>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value text-gradient">99.2%</span>
+                                    <span class="metric-label">Accuracy</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value text-gradient-accent">&lt;2s</span>
+                                    <span class="metric-label">Processing</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Expanded View -->
+                        <div class="project-expanded">
+                            <div class="story-grid">
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🎯</span>
+                                        <h4>PROBLEM</h4>
+                                    </div>
+                                    <p>Traditional voter verification systems are prone to fraud and identity
+                                        manipulation, leading to compromised election integrity.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">💡</span>
+                                        <h4>APPROACH</h4>
+                                    </div>
+                                    <p>Built a multi-layer biometric authentication system combining facial recognition,
+                                        fingerprint analysis, and document verification with AI-powered fraud detection.
+                                    </p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🛠️</span>
+                                        <h4>TECH_STACK</h4>
+                                    </div>
+                                    <div class="project-tags">
+                                        <span class="tag primary">Python</span>
+                                        <span class="tag purple">TensorFlow</span>
+                                        <span class="tag accent">OpenCV</span>
+                                        <span class="tag highlight">Face Recognition</span>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">📊</span>
+                                        <h4>RESULTS</h4>
+                                    </div>
+                                    <div class="results-grid">
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient">99.2%</span>
+                                            <span class="result-label">Authentication Accuracy</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-accent">&lt;2s</span>
+                                            <span class="result-label">Verification Time</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-purple">0.1%</span>
+                                            <span class="result-label">False Positive Rate</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">🚀</span>
+                                        <h4>IMPACT</h4>
+                                    </div>
+                                    <p>Demonstrated potential to secure election processes, prevent identity fraud, and
+                                        increase public trust in democratic systems.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-tags compact-tags">
+                            <span class="tag primary">Python</span>
+                            <span class="tag purple">Machine Learning</span>
+                            <span class="tag accent">Computer Vision</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Electro Detector -->
+                    <article class="project-card reveal" data-project="electro">
+                        <div class="project-status">
+                            <span class="status-badge">ANALYSIS COMPLETE</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon">⚡</div>
+                            <button class="project-expand-btn" aria-label="Expand project details">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="project-id">PROJECT_002</div>
+                        <h3 class="project-title">Electro Detector</h3>
+                        <p class="project-subtitle">Anomaly Detection System</p>
+
+                        <div class="project-compact">
+                            <p class="project-description">ML-powered system for analyzing electrical patterns and
+                                detecting anomalies in real-time, helping prevent equipment failures.</p>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value text-gradient">97.5%</span>
+                                    <span class="metric-label">Detection Rate</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value text-gradient-accent">&lt;1%</span>
+                                    <span class="metric-label">False Positives</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-expanded">
+                            <div class="story-grid">
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🎯</span>
+                                        <h4>PROBLEM</h4>
+                                    </div>
+                                    <p>Electrical equipment failures cause costly downtime and safety hazards. Manual
+                                        monitoring is inefficient and error-prone.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">💡</span>
+                                        <h4>APPROACH</h4>
+                                    </div>
+                                    <p>Developed a real-time anomaly detection system using LSTM neural networks to
+                                        analyze electrical signal patterns and predict potential failures.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🛠️</span>
+                                        <h4>TECH_STACK</h4>
+                                    </div>
+                                    <div class="project-tags">
+                                        <span class="tag primary">Python</span>
+                                        <span class="tag accent">TensorFlow</span>
+                                        <span class="tag highlight">scikit-learn</span>
+                                        <span class="tag purple">Signal Processing</span>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">📊</span>
+                                        <h4>RESULTS</h4>
+                                    </div>
+                                    <div class="results-grid">
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient">97.5%</span>
+                                            <span class="result-label">Anomaly Detection Rate</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-accent">&lt;1%</span>
+                                            <span class="result-label">False Positive Rate</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-purple">Real-time</span>
+                                            <span class="result-label">Processing Speed</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">🚀</span>
+                                        <h4>IMPACT</h4>
+                                    </div>
+                                    <p>Enables predictive maintenance, reduces downtime costs, and improves workplace
+                                        safety in industrial environments.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-tags compact-tags">
+                            <span class="tag primary">Python</span>
+                            <span class="tag accent">TensorFlow</span>
+                            <span class="tag highlight">scikit-learn</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: NyayaInsight -->
+                    <article class="project-card reveal" data-project="nyaya">
+                        <div class="project-status">
+                            <span class="status-badge">ANALYSIS COMPLETE</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon">⚖️</div>
+                            <button class="project-expand-btn" aria-label="Expand project details">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="project-id">PROJECT_003</div>
+                        <h3 class="project-title">NyayaInsight</h3>
+                        <p class="project-subtitle">Legal Analytics Platform</p>
+
+                        <div class="project-compact">
+                            <p class="project-description">AI-driven legal analytics platform for case prediction and
+                                document analysis using advanced NLP techniques.</p>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value text-gradient-purple">89%</span>
+                                    <span class="metric-label">Prediction</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value text-gradient">10K+</span>
+                                    <span class="metric-label">Documents</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-expanded">
+                            <div class="story-grid">
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🎯</span>
+                                        <h4>PROBLEM</h4>
+                                    </div>
+                                    <p>Legal professionals spend excessive time on case research. Predicting case
+                                        outcomes requires analyzing thousands of precedents manually.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">💡</span>
+                                        <h4>APPROACH</h4>
+                                    </div>
+                                    <p>Created an NLP-powered platform that analyzes legal documents, extracts key
+                                        entities, and predicts case outcomes based on historical data patterns.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🛠️</span>
+                                        <h4>TECH_STACK</h4>
+                                    </div>
+                                    <div class="project-tags">
+                                        <span class="tag primary">Python</span>
+                                        <span class="tag purple">BERT</span>
+                                        <span class="tag accent">spaCy</span>
+                                        <span class="tag highlight">NLP</span>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">📊</span>
+                                        <h4>RESULTS</h4>
+                                    </div>
+                                    <div class="results-grid">
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-purple">89%</span>
+                                            <span class="result-label">Prediction Accuracy</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient">10K+</span>
+                                            <span class="result-label">Documents Analyzed</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-accent">70%</span>
+                                            <span class="result-label">Time Saved</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">🚀</span>
+                                        <h4>IMPACT</h4>
+                                    </div>
+                                    <p>Democratizes legal research, helps lawyers prepare stronger cases, and increases
+                                        access to justice through data-driven insights.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-tags compact-tags">
+                            <span class="tag primary">Python</span>
+                            <span class="tag purple">NLP</span>
+                            <span class="tag primary">Machine Learning</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Data Analytics Dashboard -->
+                    <article class="project-card reveal" data-project="dashboard">
+                        <div class="project-status">
+                            <span class="status-badge">ANALYSIS COMPLETE</span>
+                        </div>
+                        <div class="project-header">
+                            <div class="project-icon">📊</div>
+                            <button class="project-expand-btn" aria-label="Expand project details">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="project-id">PROJECT_004</div>
+                        <h3 class="project-title">Data Analytics Dashboard</h3>
+                        <p class="project-subtitle">Interactive Visualization</p>
+
+                        <div class="project-compact">
+                            <p class="project-description">Comprehensive data visualization dashboard for analyzing
+                                complex datasets with interactive charts and automated reporting.</p>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value text-gradient-accent">50+</span>
+                                    <span class="metric-label">Datasets</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value text-gradient-purple">25+</span>
+                                    <span class="metric-label">Charts</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-expanded">
+                            <div class="story-grid">
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🎯</span>
+                                        <h4>PROBLEM</h4>
+                                    </div>
+                                    <p>Businesses struggle to visualize and understand complex datasets. Existing tools
+                                        are either too complex or lack customization.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">💡</span>
+                                        <h4>APPROACH</h4>
+                                    </div>
+                                    <p>Built a flexible dashboard system with drag-and-drop widgets, real-time data
+                                        updates, and automated report generation capabilities.</p>
+                                </div>
+                                <div class="story-section">
+                                    <div class="story-header">
+                                        <span class="story-icon">🛠️</span>
+                                        <h4>TECH_STACK</h4>
+                                    </div>
+                                    <div class="project-tags">
+                                        <span class="tag primary">Python</span>
+                                        <span class="tag accent">Pandas</span>
+                                        <span class="tag purple">Plotly</span>
+                                        <span class="tag highlight">Streamlit</span>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">📊</span>
+                                        <h4>RESULTS</h4>
+                                    </div>
+                                    <div class="results-grid">
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-accent">50+</span>
+                                            <span class="result-label">Datasets Supported</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient-purple">25+</span>
+                                            <span class="result-label">Chart Types</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="result-value text-gradient">Auto</span>
+                                            <span class="result-label">Report Generation</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="story-section full-width">
+                                    <div class="story-header">
+                                        <span class="story-icon">🚀</span>
+                                        <h4>IMPACT</h4>
+                                    </div>
+                                    <p>Empowers non-technical users to derive insights from data, accelerates
+                                        decision-making, and reduces dependency on data teams.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-tags compact-tags">
+                            <span class="tag primary">Python</span>
+                            <span class="tag accent">Pandas</span>
+                            <span class="tag purple">Plotly</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="section-cta reveal">
+                    <a href="https://github.com/Amy-7-ch" target="_blank" class="btn-ghost">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                        FETCH ALL_PROJECTS FROM GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section - TIMELINE ENGINE -->
+        <section class="section section-alt" id="experience">
+            <div class="section-marker">
+                <span class="marker-number">04</span>
+                <span class="marker-line"></span>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag reveal">// TIMELINE_ENGINE</div>
+                    <h2 class="section-title reveal">Experience & <span class="text-gradient">Education</span></h2>
+                </div>
+                <div class="experience-grid">
+                    <div class="experience-column">
+                        <div class="experience-header reveal">
+                            <div class="exp-icon">💼</div>
+                            <h3>Experience</h3>
+                            <span class="exp-count">4 entries</span>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-track"></div>
+                            <div class="timeline-item reveal" data-year="2025">
+                                <div class="timeline-dot">
+                                    <div class="dot-ping"></div>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <div>
+                                            <h4>AI/ML Intern</h4>
+                                            <p class="timeline-company">IBM(Edu-net, AICTE)</p>
+                                        </div>
+                                        <span class="timeline-badge active">ACTIVE</span>
+                                    </div>
+                                    <p class="timeline-meta">Remote • Dec 2025 - Present</p>
+                                    <p class="timeline-desc">Working on cutting-edge AI and ML projects, developing
+                                        intelligent solutions for enterprise applications.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal" data-year="2025">
+                                <div class="timeline-dot accent">
+                                    <div class="dot-ping"></div>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <div>
+                                            <h4>Google Student Ambassador (President)</h4>
+                                            <p class="timeline-company">Google - GDG on Campus</p>
+                                        </div>
+                                        <span class="timeline-badge active">ACTIVE</span>
+                                    </div>
+                                    <p class="timeline-meta">Amravati, Maharashtra • Aug 2025 - Present</p>
+                                    <p class="timeline-desc">Representing Google on campus, organizing tech events, and
+                                        fostering a community of developers.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal" data-year="2025">
+                                <div class="timeline-dot purple"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <div>
+                                            <h4>Technical Head</h4>
+                                            <p class="timeline-company">P.R. Pote Patil College</p>
+                                        </div>
+                                        <span class="timeline-badge active">ACTIVE</span>
+                                    </div>
+                                    <p class="timeline-meta">Amravati • July 2025 - Present</p>
+                                    <p class="timeline-desc">Leading technical initiatives, mentoring students, and
+                                        organizing hackathons.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal" data-year="2025">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Web Development Intern</h4>
+                                    <p class="timeline-company">Prodigy InfoTech Pvt Ltd</p>
+                                    <p class="timeline-meta">Remote • June 2025 - July 2025</p>
+                                    <p class="timeline-desc">Developed responsive web applications with modern
+                                        technologies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-column">
+                        <div class="experience-header reveal">
+                            <div class="exp-icon">🎓</div>
+                            <h3>Education</h3>
+                        </div>
+                        <div class="education-card reveal">
+                            <div class="edu-badge">IN PROGRESS</div>
+                            <h4>B.Tech in AI & Data Science</h4>
+                            <p class="edu-institution">P.R. Pote Patil College of Engineering</p>
+                            <p class="edu-meta">Amravati, Maharashtra • 2024 - 2028</p>
+                            <div class="edu-progress">
+                                <div class="edu-progress-bar" style="--progress: 25%"></div>
+                                <span class="edu-progress-text">Year 1 of 4</span>
+                            </div>
+                        </div>
+
+                        <div class="experience-header reveal" style="margin-top: 2rem;">
+                            <div class="exp-icon">🏆</div>
+                            <h3>Certifications</h3>
+                            <span class="exp-count">5 verified</span>
+                        </div>
+                        <div class="certifications-grid">
+                            <div class="cert-card reveal">
+                                <div class="cert-icon">🐍</div>
+                                <div class="cert-content">
+                                    <h4>Python Full Stack</h4>
+                                    <p>Eduskil Academy</p>
+                                </div>
+                                <div class="cert-verified">✓</div>
+                            </div>
+                            <div class="cert-card reveal">
+                                <div class="cert-icon">📊</div>
+                                <div class="cert-content">
+                                    <h4>Data Science</h4>
+                                    <p>Internshala</p>
+                                </div>
+                                <div class="cert-verified">✓</div>
+                            </div>
+                            <div class="cert-card reveal">
+                                <div class="cert-icon">✅</div>
+                                <div class="cert-content">
+                                    <h4>Python Certified</h4>
+                                    <p>HackerRank</p>
+                                </div>
+                                <div class="cert-verified">✓</div>
+                            </div>
+                            <div class="cert-card reveal">
+                                <div class="cert-icon">🤖</div>
+                                <div class="cert-content">
+                                    <h4>Gen AI Analytics</h4>
+                                    <p>Tata</p>
+                                </div>
+                                <div class="cert-verified">✓</div>
+                            </div>
+                            <div class="cert-card reveal">
+                                <div class="cert-icon">💎</div>
+                                <div class="cert-content">
+                                    <h4>Gemini AI</h4>
+                                    <p>Google</p>
+                                </div>
+                                <div class="cert-verified">✓</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section - SIGNAL TRANSMISSION -->
+        <section class="section" id="contact">
+            <div class="section-marker">
+                <span class="marker-number">05</span>
+                <span class="marker-line"></span>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag reveal">// SIGNAL_TRANSMISSION</div>
+                    <h2 class="section-title reveal">Let's <span class="text-gradient">Connect</span></h2>
+                    <p class="section-description reveal">Have a project in mind or want to collaborate? Initialize a
+                        connection!</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3 class="reveal">Connection Endpoints</h3>
+                        <div class="contact-cards">
+                            <a href="mailto:amaychinchmalatpure77@gmail.com" class="contact-card reveal">
+                                <div class="contact-card-glow"></div>
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                        </path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="contact-label">EMAIL_ADDRESS</p>
+                                    <p class="contact-value">er.engineer77@gmail.com</p>
+                                </div>
+                                <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12,5 19,12 12,19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="tel:+917020859930" class="contact-card reveal">
+                                <div class="contact-card-glow"></div>
+                                <div class="contact-icon accent">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="contact-label">PHONE_NUMBER</p>
+                                    <p class="contact-value">+91 7020859930</p>
+                                </div>
+                                <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12,5 19,12 12,19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="https://linkedin.com/in/amy716" target="_blank" class="contact-card reveal">
+                                <div class="contact-card-glow"></div>
+                                <div class="contact-icon purple">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                        </path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="contact-label">LINKEDIN_PROFILE</p>
+                                    <p class="contact-value">linkedin.com/in/amy716</p>
+                                </div>
+                                <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12,5 19,12 12,19"></polyline>
+                                </svg>
+                            </a>
+                            <div class="contact-card reveal">
+                                <div class="contact-card-glow"></div>
+                                <div class="contact-icon highlight">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="contact-label">LOCATION_DATA</p>
+                                    <p class="contact-value">Amravati, Maharashtra, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="availability-card reveal">
+                            <div class="availability-header">
+                                <span class="availability-icon">📡</span>
+                                <h4>Signal Status: ACTIVE</h4>
+                            </div>
+                            <p>I'm currently looking for internship opportunities in Data Analytics. Let's build
+                                something amazing together!</p>
+                            <div class="availability-status">
+                                <span class="status-dot pulsing"></span>
+                                <span>Ready to receive transmissions</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container reveal">
+                        <div class="form-header">
+                            <h3>Transmit Message</h3>
+                            <span class="form-status">SECURE CONNECTION</span>
+                        </div>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">SENDER_NAME</label>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">SENDER_EMAIL</label>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">SUBJECT_LINE</label>
+                                <input type="text" id="subject" name="subject" placeholder="Project Collaboration"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">MESSAGE_BODY</label>
+                                <textarea id="message" name="message" rows="5"
+                                    placeholder="Tell me about your project or opportunity..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn-glow">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22,2 15,22 11,13 2,9 22,2"></polygon>
+                                </svg>
+                                TRANSMIT_MESSAGE
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="nav-logo">
+                            <div class="logo-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <span>Amy<span class="text-gradient">.neural</span></span>
+                        </a>
+                        <p>Data Analyst passionate about transforming data into actionable insights.</p>
+                        <div class="footer-version">NEURAL_OS v3.0 // BUILD 2026.03</div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-social">
+                        <h4>Connect</h4>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/amy716" target="_blank" class="social-link"><svg width="20"
+                                    height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg></a>
+                            <a href="mailto:er.engineer77@gmail.com" class="social-link"><svg width="20" height="20"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg></a>
+                            <a href="tel:+917020859930" class="social-link"><svg width="20" height="20"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg></a>
+                            <a href="https://github.com/Amy-7-ch" target="_blank" class="social-link"><svg width="20"
+                                    height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 Amay Chinchmalatpure. All rights reserved.</p>
+                    <p class="footer-credit">Powered by <span class="text-gradient">Neural Data OS</span></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ========================================
+         AI ASSISTANT
+    ======================================== -->
+    <div class="ai-assistant" id="aiAssistant">
+        <button class="ai-toggle" id="aiToggle" aria-label="Toggle AI Assistant">
+            <div class="ai-toggle-bg"></div>
+            <svg class="ai-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path
+                    d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83">
+                </path>
+            </svg>
+            <svg class="ai-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span class="ai-notification" id="aiNotification">1</span>
+        </button>
+        <div class="ai-panel" id="aiPanel">
+            <div class="ai-header">
+                <div class="ai-avatar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h4>Neural Assistant</h4>
+                    <span class="ai-status"><span class="ai-status-dot"></span>Online</span>
+                </div>
+            </div>
+            <div class="ai-content" id="aiContent">
+                <p class="ai-message">👋 Hello! I'm Amy's Neural Assistant. How can I help you explore this portfolio?
+                </p>
+            </div>
+            <div class="ai-actions">
+                <button class="ai-action-btn" data-action="explain">
+                    <span class="action-icon">📖</span>
+                    Explain Project
+                </button>
+                <button class="ai-action-btn" data-action="strengths">
+                    <span class="action-icon">💪</span>
+                    Show Strengths
+                </button>
+                <button class="ai-action-btn" data-action="fit">
+                    <span class="action-icon">🎯</span>
+                    Best Fit Role
+                </button>
+                <button class="ai-action-btn" data-action="contact">
+                    <span class="action-icon">📧</span>
+                    Contact Info
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Behavior Hint Banner -->
+    <div class="hint-banner" id="hintBanner">
+        <span class="hint-icon">💡</span>
+        <span class="hint-text" id="hintText">Recommended: View Projects</span>
+        <button class="hint-close" id="hintClose">×</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
